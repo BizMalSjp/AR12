@@ -215,7 +215,7 @@ function pickObject(touch) {
   return null;
 }
 const OBJECT_Z = -4;      // 画像を置く奥行き（position の3つ目の値と合わせる）
-const ROTATE_SPEED = 0.5; // 1本指で動かした1pxあたりの回転角（度）
+const ROTATE_SPEED = 1.2; // 1本指で動かした1pxあたりの回転角（度）。短いスワイプでも回しやすくする。
 
 // 指を置いた時点の状態（指の本数が変わるたびに取り直す）
 let gesture = null;
